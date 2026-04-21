@@ -6,6 +6,7 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![C++](https://img.shields.io/badge/C++-20-orange)
 ![WebAssembly](https://img.shields.io/badge/WebAssembly-3.0-purple)
+[![CI](https://github.com/moggan1337/NexusCore/actions/workflows/ci.yml/badge.svg)](https://github.com/moggan1337/NexusCore/actions/workflows/ci.yml)
 
 **High-Performance WebAssembly Runtime with JIT Compilation**
 
@@ -14,6 +15,24 @@
 </div>
 
 ---
+
+## 🎬 Demo
+![NexusCore Demo](demo.gif)
+
+*WebAssembly runtime with JIT compilation*
+
+## Screenshots
+| Component | Preview |
+|-----------|---------|
+| Module Loader | ![loader](screenshots/module-loader.png) |
+| JIT View | ![jit](screenshots/jit-view.png) |
+| Execution Stats | ![stats](screenshots/exec-stats.png) |
+
+## Visual Description
+Module loader shows WASM binary being parsed into structures. JIT view displays compiled machine code with optimization level. Execution stats show instruction counts and timing.
+
+---
+
 
 ## Table of Contents
 
